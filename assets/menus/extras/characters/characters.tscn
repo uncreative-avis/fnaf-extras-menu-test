@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://b555jia1hdunm"]
+
+[ext_resource type="Texture2D" uid="uid://bm3oa05ci82w5" path="res://icon.svg" id="1_c73wc"]
+[ext_resource type="Theme" uid="uid://d1s05qy6cu0j2" path="res://assets/shared/themes/menu_theme.tres" id="1_insdf"]
+[ext_resource type="Script" uid="uid://bet5j8y6w32jn" path="res://assets/menus/extras/characters/characters.gd" id="2_7js6q"]
+[ext_resource type="Script" uid="uid://bdiy77uuc3d0x" path="res://assets/menus/extras/characters/character_info/extras_character_info.gd" id="3_y3qsm"]
+[ext_resource type="Resource" uid="uid://cb5so3nrikr1q" path="res://assets/menus/extras/characters/character_info/freddybear_plush.tres" id="4_guqtd"]
+[ext_resource type="Resource" uid="uid://b31liigjlbgm4" path="res://assets/menus/extras/characters/character_info/cabinet.tres" id="5_guqtd"]
+[ext_resource type="Script" uid="uid://c3e8ywl0m1m40" path="res://addons/controller_icons/objects/ControllerIconTexture.gd" id="7_bx2pg"]
+
+[sub_resource type="Texture2D" id="Texture2D_14iqi"]
+resource_local_to_scene = false
+resource_name = ""
+script = ExtResource("7_bx2pg")
+path = "tab_previous"
+metadata/_custom_type_script = "uid://c3e8ywl0m1m40"
+
+[sub_resource type="Texture2D" id="Texture2D_qwwy8"]
+resource_local_to_scene = false
+resource_name = ""
+script = ExtResource("7_bx2pg")
+path = "tab_next"
+metadata/_custom_type_script = "uid://c3e8ywl0m1m40"
+
+[node name="Characters" type="MarginContainer" unique_id=1263909603]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_insdf")
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+script = ExtResource("2_7js6q")
+characters_list = Array[ExtResource("3_y3qsm")]([ExtResource("4_guqtd"), ExtResource("5_guqtd")])
+metadata/_tab_index = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=304446883]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="CharacterSprite" type="TextureRect" parent="HBoxContainer" unique_id=1136153212]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+texture = ExtResource("1_c73wc")
+expand_mode = 5
+stretch_mode = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=97653327]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CharacterName" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=1457384940]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TitleLabel"
+text = "NAME GOES HERE"
+
+[node name="CharacterPronouns" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=1436764555]
+unique_name_in_owner = true
+layout_mode = 2
+text = "PRONOUNS GO HERE"
+
+[node name="CharacterDescription" type="RichTextLabel" parent="HBoxContainer/VBoxContainer" unique_id=1063391989]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+focus_mode = 0
+bbcode_enabled = true
+text = "CHARACTER DESCRIPTION GOES HERE"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/VBoxContainer" unique_id=1361249396]
+layout_mode = 2
+
+[node name="PreviousButton" type="Button" parent="HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1515822525]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "<<"
+icon = SubResource("Texture2D_14iqi")
+
+[node name="NextButton" type="Button" parent="HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1528739557]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = ">>"
+icon = SubResource("Texture2D_qwwy8")
+icon_alignment = 2
+expand_icon = true

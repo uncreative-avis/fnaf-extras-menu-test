@@ -1,0 +1,29 @@
+[gd_resource type="Theme" format=3 uid="uid://d1s05qy6cu0j2"]
+
+[ext_resource type="FontFile" uid="uid://cwlyui1vhm1dd" path="res://assets/shared/themes/fonts/open_dyslexic.otf" id="1_pghhr"]
+[ext_resource type="FontFile" uid="uid://08qftu81rn8h" path="res://assets/shared/themes/fonts/Andika-Regular.ttf" id="2_pghhr"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_14iqi"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 10
+border_blend = true
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.75000006)
+shadow_size = 5
+
+[resource]
+default_font = ExtResource("2_pghhr")
+default_font_size = 20
+Button/constants/icon_max_width = 50
+ShadowPanel/base_type = &"PanelContainer"
+ShadowPanel/styles/panel = SubResource("StyleBoxFlat_14iqi")
+TitleLabel/base_type = &"Label"
+TitleLabel/font_sizes/font_size = 32
+TitleLabel/fonts/font = ExtResource("1_pghhr")

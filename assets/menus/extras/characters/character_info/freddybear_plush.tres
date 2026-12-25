@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ExtrasCharacterInfo" format=3 uid="uid://cb5so3nrikr1q"]
+
+[ext_resource type="Script" uid="uid://bdiy77uuc3d0x" path="res://assets/menus/extras/characters/character_info/extras_character_info.gd" id="1_hg8c0"]
+[ext_resource type="Texture2D" uid="uid://dqsc4o2dbclxq" path="res://assets/menus/extras/characters/character_info/freddybear_plush.png" id="2_qeohw"]
+
+[resource]
+script = ExtResource("1_hg8c0")
+sprite = ExtResource("2_qeohw")
+name = "Freddybear Plush"
+pronouns = "it/they/he"
+description = "A strange little plushie resembling Freddybear (not to be confused with Freddy) - the animatronic that lead to the Freddy's brand closing down in 1983 due to an accident involving a child."
+metadata/_custom_type_script = "uid://bdiy77uuc3d0x"
