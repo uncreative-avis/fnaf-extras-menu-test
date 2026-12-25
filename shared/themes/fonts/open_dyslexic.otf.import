@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://cwlyui1vhm1dd"
-path="res://.godot/imported/open_dyslexic.otf-cc5f89a203ba93b4627fdd5a58b9eb02.fontdata"
+path="res://.godot/imported/open_dyslexic.otf-76b3019b99730a4242ddc5806e21a28a.fontdata"
 
 [deps]
 
-source_file="res://assets/shared/themes/fonts/open_dyslexic.otf"
-dest_files=["res://.godot/imported/open_dyslexic.otf-cc5f89a203ba93b4627fdd5a58b9eb02.fontdata"]
+source_file="res://shared/themes/fonts/open_dyslexic.otf"
+dest_files=["res://.godot/imported/open_dyslexic.otf-76b3019b99730a4242ddc5806e21a28a.fontdata"]
 
 [params]
 

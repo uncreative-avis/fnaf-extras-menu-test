@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c4nbxmp8vndhn"]
 
-[ext_resource type="Script" uid="uid://dslo43p15vbiu" path="res://assets/shared/ui/controller_prompt/controller_prompt.gd" id="1_afmc1"]
+[ext_resource type="Script" uid="uid://dslo43p15vbiu" path="res://shared/ui/controller_prompt/controller_prompt.gd" id="1_afmc1"]
 [ext_resource type="Script" uid="uid://c3e8ywl0m1m40" path="res://addons/controller_icons/objects/ControllerIconTexture.gd" id="2_323oh"]
 
 [sub_resource type="Texture2D" id="Texture2D_n4ih5"]

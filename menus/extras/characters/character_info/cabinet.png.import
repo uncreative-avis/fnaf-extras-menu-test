@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://u1ysk0eyryvo"
-path="res://.godot/imported/cabinet.png-d33ba87c8a9112f12faccef76a1048f4.ctex"
+path="res://.godot/imported/cabinet.png-e6a6566573f8bfb0624021d6c818726d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/menus/extras/characters/character_info/cabinet.png"
-dest_files=["res://.godot/imported/cabinet.png-d33ba87c8a9112f12faccef76a1048f4.ctex"]
+source_file="res://menus/extras/characters/character_info/cabinet.png"
+dest_files=["res://.godot/imported/cabinet.png-e6a6566573f8bfb0624021d6c818726d.ctex"]
 
 [params]
 

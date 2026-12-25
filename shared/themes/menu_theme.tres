@@ -1,7 +1,7 @@
 [gd_resource type="Theme" format=3 uid="uid://d1s05qy6cu0j2"]
 
-[ext_resource type="FontFile" uid="uid://cwlyui1vhm1dd" path="res://assets/shared/themes/fonts/open_dyslexic.otf" id="1_pghhr"]
-[ext_resource type="FontFile" uid="uid://08qftu81rn8h" path="res://assets/shared/themes/fonts/Andika-Regular.ttf" id="2_pghhr"]
+[ext_resource type="FontFile" uid="uid://cwlyui1vhm1dd" path="res://shared/themes/fonts/open_dyslexic.otf" id="1_pghhr"]
+[ext_resource type="FontFile" uid="uid://08qftu81rn8h" path="res://shared/themes/fonts/Andika-Regular.ttf" id="2_pghhr"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_14iqi"]
 content_margin_left = 10.0

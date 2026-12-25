@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://b555jia1hdunm"]
 
 [ext_resource type="Texture2D" uid="uid://bm3oa05ci82w5" path="res://icon.svg" id="1_c73wc"]
-[ext_resource type="Theme" uid="uid://d1s05qy6cu0j2" path="res://assets/shared/themes/menu_theme.tres" id="1_insdf"]
-[ext_resource type="Script" uid="uid://bet5j8y6w32jn" path="res://assets/menus/extras/characters/characters.gd" id="2_7js6q"]
-[ext_resource type="Script" uid="uid://bdiy77uuc3d0x" path="res://assets/menus/extras/characters/character_info/extras_character_info.gd" id="3_y3qsm"]
-[ext_resource type="Resource" uid="uid://cb5so3nrikr1q" path="res://assets/menus/extras/characters/character_info/freddybear_plush.tres" id="4_guqtd"]
-[ext_resource type="Resource" uid="uid://b31liigjlbgm4" path="res://assets/menus/extras/characters/character_info/cabinet.tres" id="5_guqtd"]
+[ext_resource type="Theme" uid="uid://d1s05qy6cu0j2" path="res://shared/themes/menu_theme.tres" id="1_insdf"]
+[ext_resource type="Script" uid="uid://bet5j8y6w32jn" path="res://menus/extras/characters/characters.gd" id="2_7js6q"]
+[ext_resource type="Script" uid="uid://bdiy77uuc3d0x" path="res://menus/extras/characters/character_info/extras_character_info.gd" id="3_y3qsm"]
+[ext_resource type="Resource" uid="uid://cb5so3nrikr1q" path="res://menus/extras/characters/character_info/freddybear_plush.tres" id="4_guqtd"]
+[ext_resource type="Resource" uid="uid://b31liigjlbgm4" path="res://menus/extras/characters/character_info/cabinet.tres" id="5_guqtd"]
 [ext_resource type="Script" uid="uid://c3e8ywl0m1m40" path="res://addons/controller_icons/objects/ControllerIconTexture.gd" id="7_bx2pg"]
 
 [sub_resource type="Texture2D" id="Texture2D_14iqi"]

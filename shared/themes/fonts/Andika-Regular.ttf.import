@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://08qftu81rn8h"
-path="res://.godot/imported/Andika-Regular.ttf-1d10eb3b9795f96f7e16f7eda805c04d.fontdata"
+path="res://.godot/imported/Andika-Regular.ttf-12fd8b73431d4be23ac9edbf7b98d9aa.fontdata"
 
 [deps]
 
-source_file="res://assets/shared/themes/fonts/Andika-Regular.ttf"
-dest_files=["res://.godot/imported/Andika-Regular.ttf-1d10eb3b9795f96f7e16f7eda805c04d.fontdata"]
+source_file="res://shared/themes/fonts/Andika-Regular.ttf"
+dest_files=["res://.godot/imported/Andika-Regular.ttf-12fd8b73431d4be23ac9edbf7b98d9aa.fontdata"]
 
 [params]
 

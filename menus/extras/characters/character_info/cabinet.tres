@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="ExtrasCharacterInfo" format=3 uid="uid://b31liigjlbgm4"]
 
-[ext_resource type="Script" uid="uid://bdiy77uuc3d0x" path="res://assets/menus/extras/characters/character_info/extras_character_info.gd" id="1_bitee"]
-[ext_resource type="Texture2D" uid="uid://u1ysk0eyryvo" path="res://assets/menus/extras/characters/character_info/cabinet.png" id="2_wocrb"]
+[ext_resource type="Script" uid="uid://bdiy77uuc3d0x" path="res://menus/extras/characters/character_info/extras_character_info.gd" id="1_bitee"]
+[ext_resource type="Texture2D" uid="uid://u1ysk0eyryvo" path="res://menus/extras/characters/character_info/cabinet.png" id="2_wocrb"]
 
 [resource]
 script = ExtResource("1_bitee")

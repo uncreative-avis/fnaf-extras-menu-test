@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://cksa61q3imav0"]
 
-[ext_resource type="Theme" uid="uid://d1s05qy6cu0j2" path="res://assets/shared/themes/menu_theme.tres" id="1_6qo1i"]
-[ext_resource type="PackedScene" uid="uid://b555jia1hdunm" path="res://assets/menus/extras/characters/characters.tscn" id="2_hx8j6"]
-[ext_resource type="PackedScene" uid="uid://c4nbxmp8vndhn" path="res://assets/shared/ui/controller_prompt/controller_prompt.tscn" id="3_14iqi"]
+[ext_resource type="Theme" uid="uid://d1s05qy6cu0j2" path="res://shared/themes/menu_theme.tres" id="1_6qo1i"]
+[ext_resource type="PackedScene" uid="uid://b555jia1hdunm" path="res://menus/extras/characters/characters.tscn" id="2_hx8j6"]
+[ext_resource type="PackedScene" uid="uid://c4nbxmp8vndhn" path="res://shared/ui/controller_prompt/controller_prompt.tscn" id="3_14iqi"]
 [ext_resource type="Script" uid="uid://c3e8ywl0m1m40" path="res://addons/controller_icons/objects/ControllerIconTexture.gd" id="4_qwwy8"]
 
 [sub_resource type="Texture2D" id="Texture2D_qwwy8"]
