@@ -76,7 +76,7 @@ vertical = true
 
 [node name="ControllerPrompt2" parent="MarginContainer/PanelContainer/BoxContainer" unique_id=832893388 instance=ExtResource("3_14iqi")]
 layout_mode = 2
-prompt = "Delete Save"
+prompt = "Back"
 icon = SubResource("Texture2D_qwwy8")
 
 [node name="ControllerPrompt" parent="MarginContainer/PanelContainer/BoxContainer" unique_id=336429734 instance=ExtResource("3_14iqi")]
