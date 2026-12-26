@@ -23,7 +23,7 @@ func _on_character_changed(index_change: int = 1) -> void:
 	current_index += index_change
 
 func _update_character() -> void:
-	Input.start_joy_vibration(1, 0.5, 0.5, 0.1)
+	Input.start_joy_vibration(0, 0.5, 0.0, 0.05)
 	
 	character_sprite.show()
 	character_name.show()
