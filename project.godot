@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 ControllerIcons="*res://addons/controller_icons/ControllerIcons.gd"
+Util="*uid://1cwb2np3adc5"
 
 [display]
 
